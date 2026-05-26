@@ -1,0 +1,9 @@
+.playwright-mcp/
+*.log
+check-*.png
+polish-*.png
+site-*.png
+*-check*.png
+services-anchor*.png
+.DS_Store
+Thumbs.db
