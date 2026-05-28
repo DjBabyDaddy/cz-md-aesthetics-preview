@@ -963,7 +963,8 @@ h1 {
 /* ── Voices (testimonials) ──────────────────────────────────────── */
 .voice-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: 24px;
   margin-top: 48px;
 }
@@ -973,7 +974,7 @@ h1 {
   background: var(--card-fill);
   border: 1px solid var(--hair);
   display: grid;
-  gap: 16px;
+  gap: 14px;
 }
 .voice-mark {
   font-family: var(--display-alt);
@@ -985,8 +986,8 @@ h1 {
 .voice p {
   margin: 0;
   font-family: var(--display);
-  font-size: 1.45rem;
-  line-height: 1.25;
+  font-size: 1.18rem;
+  line-height: 1.4;
   color: var(--ink);
   letter-spacing: -0.005em;
 }
