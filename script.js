@@ -18,6 +18,46 @@
     });
   }
 
+  // ── Contact form → email routing (mailto, no backend) ─────────
+  const contactForm = document.querySelector(".contact-form");
+  const sendButton = contactForm && contactForm.querySelector(".form-button");
+  if (contactForm && sendButton) {
+    const RECIPIENT = "Choendal4@gmail.com";
+    const formNote = contactForm.querySelector(".form-note");
+    const defaultNote = formNote ? formNote.textContent : "";
+
+    sendButton.addEventListener("click", () => {
+      const data = new FormData(contactForm);
+      const name = String(data.get("name") || "").trim();
+      const email = String(data.get("email") || "").trim();
+      const treatment = String(data.get("treatment") || "").trim();
+      const message = String(data.get("message") || "").trim();
+
+      const subject = "Consultation request" + (name ? " — " + name : "");
+      const body = [
+        "Name: " + (name || "—"),
+        "Email: " + (email || "—"),
+        "Treatment interest: " + (treatment || "—"),
+        "",
+        "Message:",
+        message || "—",
+      ].join("\n");
+
+      window.location.href =
+        "mailto:" + RECIPIENT +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+      if (formNote) {
+        formNote.textContent =
+          "Opening your email app to send this request to the practice…";
+        window.setTimeout(() => {
+          formNote.textContent = defaultNote;
+        }, 8000);
+      }
+    });
+  }
+
   const animate = () => {
     document.documentElement.classList.add("reveal-ready");
     if (!window.gsap) return;

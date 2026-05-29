@@ -193,33 +193,6 @@ h1 em, h2 em, h3 em,
     0 28px 44px -18px rgba(94, 44, 77, 0.7);
 }
 
-/* Hero badge — small glass pill near portrait */
-.glass-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 16px;
-  border-radius: 999px;
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: #fff;
-}
-.glass-badge .dot {
-  width: 8px; height: 8px; border-radius: 50%;
-  background: var(--gold-foil);
-  background-size: 200% 200%;
-  animation: foil-sweep 5s ease-in-out infinite;
-  box-shadow: 0 0 12px rgba(245, 220, 126, 0.7);
-}
-.hero-badge {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  z-index: 4;
-}
-
 /* Background layers ──────────────────────────────────────────── */
 .paper, .watermark, .grain {
   position: fixed;
