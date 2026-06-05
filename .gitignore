@@ -3,6 +3,8 @@
 check-*.png
 polish-*.png
 site-*.png
+show-*.png
+live-preview.png
 *-check*.png
 services-anchor*.png
 .DS_Store
